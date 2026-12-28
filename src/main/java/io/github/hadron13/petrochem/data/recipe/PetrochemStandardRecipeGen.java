@@ -168,7 +168,7 @@ public class PetrochemStandardRecipeGen extends BaseRecipeProvider {
                             .define('B', PetrochemTags.Metals.BRONZE.plates)
                             .define('S', CommonMetal.STEEL.plates)
                             .define('P', PetrochemBlocks.STEEL_FLUID_PIPE.get())
-                            .define('C', PetrochemBlocks.STEEL_BlOCK)
+                            .define('C', CommonMetal.STEEL.storageBlocks.items())
                             .pattern(" B ")
                             .pattern("PCP")
                             .pattern("SBS")
